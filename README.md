@@ -4,6 +4,8 @@ A small, frontend-only add-on for ComfyUI's **Nodes 2.0** interface. It restores
 
 It adds no nodes and runs no Python code. It only injects a stylesheet into the ComfyUI frontend.
 
+> **Compatible with ComfyUI 0.48.2.** Version 0.48.2 changed how widget boxes are drawn in Nodes 2.0. This extension puts the look back the way it was, and is tested on 0.48.2. See the [screenshot](#screenshot) below.
+
 ## What it changes
 
 - **Combo boxes look like dropdowns again.** The left/right stepper arrows are hidden and a down-arrow is shown instead.
@@ -31,7 +33,7 @@ Then restart ComfyUI and refresh the browser tab.
 
 ## Requirements
 
-- A ComfyUI version with the **Nodes 2.0** (Vue) node interface switched on. With the classic LiteGraph interface the styles simply don't match anything and have no effect.
+- ComfyUI 0.48.2 or later (tested on 0.48.2), with the **Nodes 2.0** (Vue) node interface switched on. With the classic LiteGraph interface the styles simply don't match anything and have no effect.
 
 ## Customizing
 
@@ -55,6 +57,12 @@ Because it depends on those internal attribute names, a future ComfyUI frontend 
 ## Uninstall
 
 Delete the `comfyui-classic-dropdowns` folder from `custom_nodes` and restart ComfyUI.
+
+## Screenshot
+
+ComfyUI 0.48.2 with Classic Dropdowns installed:
+
+![Nodes in ComfyUI 0.48.2 with Classic Dropdowns: names in a left column, each value in its own box, dropdown arrows on combo boxes](docs/screenshot.png)
 
 ## License
 
